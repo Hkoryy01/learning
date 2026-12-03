@@ -1,0 +1,69 @@
+# Learning | Creative Developer Lab
+
+Practical experiments in video automation, subtitle tooling, and front-end development.
+
+**JavaScript · Node.js · HTML · CSS**
+
+This repository brings together small, focused projects for learning and building useful creative workflows. The two command-line utilities run locally without third-party dependencies.
+
+## Projects
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| [Storyboard Toolkit](storyboard-toolkit/) | Splits narration into short scenes and exports estimated JSON and SRT timings. | Prototype |
+| [Subtitle Quality Checker](subtitle-quality-checker/) | Reports malformed timing, overlaps, long lines, and estimated reading speed in SRT files. | Prototype |
+| [Portfolio](portfolio/) | Existing personal front-end portfolio. | Existing project |
+
+## Quick start
+
+Requires Node.js 18 or newer and Git.
+
+```sh
+git clone https://github.com/Hkoryy01/learning.git
+cd learning
+npm test
+```
+
+No dependency installation is required for the two CLI tools.
+
+### Plan a storyboard
+
+```sh
+node storyboard-toolkit/cli.mjs storyboard-toolkit/example.txt storyboard 10 150
+```
+
+Outputs `storyboard.json` and `storyboard.srt`. Use a fresh output prefix if those files already exist. The last two arguments control maximum scene duration in seconds and estimated words per minute.
+
+### Check subtitles
+
+```sh
+node subtitle-quality-checker/cli.mjs storyboard.srt
+```
+
+The checker prints a JSON report. Exit code 1 indicates detected quality issues, not a crash; code 2 indicates a usage or file error.
+
+## Repository layout
+
+```text
+learning/
+├── portfolio/                   # Personal portfolio
+├── storyboard-toolkit/          # Scene planning and subtitle export
+├── subtitle-quality-checker/     # SRT validation
+├── CONTRIBUTING.md
+├── ROADMAP.md
+└── package.json
+```
+
+## Quality and limitations
+
+The initial core logic of both tools was checked in a JavaScript runtime (18 checks total). The command-line integration still needs end-to-end validation. Storyboard timings are estimates, not audio-aligned captions. Subtitle quality thresholds are heuristics. These tools do not generate videos or call AI services.
+
+The initial implementations were developed with AI assistance. This is an early-stage learning repository; adoption, downloads, and external contributions have not been established.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local testing and reporting reproducible problems, and [ROADMAP.md](ROADMAP.md) for planned improvements.
+
+**License:** A repository-wide license has not yet been selected. Public visibility alone does not grant permission to redistribute the source.
+
+Maintained through [@Hkoryy01](https://github.com/Hkoryy01).

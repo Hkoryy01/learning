@@ -1,0 +1,12 @@
+{
+  "name": "creative-developer-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local storyboard planning and subtitle validation experiments",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node storyboard-toolkit/test.mjs && node subtitle-quality-checker/test.mjs"
+  }
+}
