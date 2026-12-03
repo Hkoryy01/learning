@@ -7,6 +7,6 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node storyboard-toolkit/test.mjs && node subtitle-quality-checker/test.mjs && node --test tests/cli.test.mjs"
+    "test": "node storyboard-toolkit/test.mjs && node subtitle-quality-checker/test.mjs && node --test tests/cli.test.mjs && node --test tests/production.test.mjs"
   }
 }

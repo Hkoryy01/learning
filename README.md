@@ -16,7 +16,7 @@ This repository brings together small, focused projects for learning and buildin
 
 ## Browser workspace
 
-[Storycraft Studio](studio/) combines both tools in a responsive browser interface with local file loading and JSON/SRT downloads. See the [local launch instructions](studio/README.md). A hosted demo is not configured yet.
+[Storycraft Studio](studio/) combines both tools in a responsive browser interface with local file loading and JSON/SRT downloads. See the [local launch instructions](studio/README.md). The [production planner](studio/production.html) adds editable shot prompts, reusable character references, manual production status and user-defined generation credit estimates, with JSON and Markdown exports. A hosted demo is not configured yet.
 
 ## Quick start
 

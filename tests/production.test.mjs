@@ -1,0 +1,10 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {parseCast,buildProductionPlan,shotPrompt,productionMarkdown} from "../studio/production.mjs";
+test("parse character references including colons in descriptions",()=>{assert.deepEqual(parseCast("Ada: coat: red\n\nBen: boots"),[{name:"Ada",description:"coat: red"},{name:"Ben",description:"boots"}]);});
+test("reject malformed or duplicate names",()=>{assert.throws(()=>parseCast("Ada"));assert.throws(()=>parseCast("Ada: red\nada: blue"));});
+test("estimate credits from actual shot count and user assumptions",()=>{const p=buildProductionPlan("One two three four five",{maxSeconds:2,wordsPerMinute:60,creditsPerAttempt:12,attempts:3});assert.equal(p.shots.length,3);assert.equal(p.estimatedCredits,108);assert.ok(p.shots.every(s=>s.durationMs<=2000));});
+test("include only selected characters and preserve visual instructions",()=>{const p=buildProductionPlan("A quiet evening.",{cast:"Ada: red coat\nBen: blue coat"});const s=p.shots[0];s.characterNames=["Ada"];s.visual="A snow-covered road";s.camera="Wide shot";const prompt=shotPrompt(p,s);assert.match(prompt,/Ada: red coat/);assert.doesNotMatch(prompt,/Ben: blue coat/);assert.match(prompt,/A snow-covered road/);assert.match(prompt,/Wide shot/);});
+test("reject invalid cost inputs",()=>{assert.throws(()=>buildProductionPlan("Hello",{attempts:0}));assert.throws(()=>buildProductionPlan("Hello",{creditsPerAttempt:1.5}));assert.throws(()=>buildProductionPlan("Hello",{aspectRatio:"4:3"}));});
+test("markdown export includes estimate and status",()=>{const p=buildProductionPlan("Hello.",{creditsPerAttempt:5,attempts:2});p.shots[0].status="complete";assert.match(productionMarkdown(p),/Estimated credits: 10/);assert.match(productionMarkdown(p),/Shot 1 — complete/);});
+test("empty text yields zero shots and credits",()=>{const p=buildProductionPlan(" ");assert.equal(p.shots.length,0);assert.equal(p.estimatedCredits,0);});

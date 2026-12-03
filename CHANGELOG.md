@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add Storycraft Studio browser workspace and a production planner for editable shot prompts, character references, progress and user-defined credit estimates.
+- Add seven production-planner core test cases.
+
 - Add CLI integration tests covering export, input errors, output collisions, and validator exit codes.
 - Roll back newly created storyboard JSON when SRT export fails, without overwriting existing files.
 - Continue to use dependency-free Node.js tooling.
