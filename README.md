@@ -66,6 +66,6 @@ The initial implementations were developed with AI assistance. This is an early-
 
 See [CHANGELOG.md](CHANGELOG.md) for changes. See [CONTRIBUTING.md](CONTRIBUTING.md) for local testing and reporting reproducible problems, and [ROADMAP.md](ROADMAP.md) for planned improvements.
 
-**License:** A repository-wide license has not yet been selected. Public visibility alone does not grant permission to redistribute the source.
+**License:** The [Storyboard Toolkit](storyboard-toolkit/LICENSE) and [Subtitle Quality Checker](subtitle-quality-checker/LICENSE) are offered under the MIT license to the extent rights exist in their original code and documentation. The pre-existing portfolio is not covered by these licenses; no repository-wide license is claimed.
 
 Maintained through [@Hkoryy01](https://github.com/Hkoryy01).

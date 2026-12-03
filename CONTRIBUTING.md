@@ -22,4 +22,4 @@ Include the tool name, operating system, Node.js version, minimal input that rep
 - Review and disclose substantial AI-generated changes.
 - Do not submit duplicate or automated low-value pull requests.
 
-The owner has not yet selected a repository-wide license. Please discuss substantial contributions with the owner before submitting code.
+The two CLI tools use the MIT license. By submitting a contribution to either tool, you agree to license your contribution under its MIT license and confirm you have the right to do so. The existing portfolio is excluded; discuss contributions to it with the owner.
