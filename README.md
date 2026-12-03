@@ -51,18 +51,20 @@ learning/
 ├── subtitle-quality-checker/     # SRT validation
 ├── CONTRIBUTING.md
 ├── ROADMAP.md
+├── tests/                      # CLI integration tests
+├── CHANGELOG.md
 └── package.json
 ```
 
 ## Quality and limitations
 
-The initial core logic of both tools was checked in a JavaScript runtime (18 checks total). The command-line integration still needs end-to-end validation. Storyboard timings are estimates, not audio-aligned captions. Subtitle quality thresholds are heuristics. These tools do not generate videos or call AI services.
+The initial core logic of both tools was checked in a JavaScript runtime (18 checks total). The test suite now includes five end-to-end CLI test cases for file output, collisions and exit codes; execution results must be checked separately. Storyboard timings are estimates, not audio-aligned captions. Subtitle quality thresholds are heuristics. These tools do not generate videos or call AI services.
 
 The initial implementations were developed with AI assistance. This is an early-stage learning repository; adoption, downloads, and external contributions have not been established.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for local testing and reporting reproducible problems, and [ROADMAP.md](ROADMAP.md) for planned improvements.
+See [CHANGELOG.md](CHANGELOG.md) for changes. See [CONTRIBUTING.md](CONTRIBUTING.md) for local testing and reporting reproducible problems, and [ROADMAP.md](ROADMAP.md) for planned improvements.
 
 **License:** A repository-wide license has not yet been selected. Public visibility alone does not grant permission to redistribute the source.
 
