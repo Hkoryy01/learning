@@ -14,6 +14,10 @@ This repository brings together small, focused projects for learning and buildin
 | [Subtitle Quality Checker](subtitle-quality-checker/) | Reports malformed timing, overlaps, long lines, and estimated reading speed in SRT files. | Prototype |
 | [Portfolio](portfolio/) | Existing personal front-end portfolio. | Existing project |
 
+## Browser workspace
+
+[Storycraft Studio](studio/) combines both tools in a responsive browser interface with local file loading and JSON/SRT downloads. See the [local launch instructions](studio/README.md). A hosted demo is not configured yet.
+
 ## Quick start
 
 Requires Node.js 18 or newer and Git.
@@ -46,6 +50,7 @@ The checker prints a JSON report. Exit code 1 indicates detected quality issues,
 
 ```text
 learning/
+├── studio/                      # Browser workspace
 ├── portfolio/                   # Personal portfolio
 ├── storyboard-toolkit/          # Scene planning and subtitle export
 ├── subtitle-quality-checker/     # SRT validation
@@ -66,6 +71,6 @@ The initial implementations were developed with AI assistance. This is an early-
 
 See [CHANGELOG.md](CHANGELOG.md) for changes. See [CONTRIBUTING.md](CONTRIBUTING.md) for local testing and reporting reproducible problems, and [ROADMAP.md](ROADMAP.md) for planned improvements.
 
-**License:** The [Storyboard Toolkit](storyboard-toolkit/LICENSE) and [Subtitle Quality Checker](subtitle-quality-checker/LICENSE) are offered under the MIT license to the extent rights exist in their original code and documentation. The pre-existing portfolio is not covered by these licenses; no repository-wide license is claimed.
+**License:** The [Storyboard Toolkit](storyboard-toolkit/LICENSE) and [Subtitle Quality Checker](subtitle-quality-checker/LICENSE) are offered under the MIT license to the extent rights exist in their original code and documentation. The [Storycraft Studio interface](studio/LICENSE) uses the same MIT license. The pre-existing portfolio is not covered by these licenses; no repository-wide license is claimed.
 
 Maintained through [@Hkoryy01](https://github.com/Hkoryy01).

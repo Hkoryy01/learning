@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storycraft Studio | Creative Developer Lab</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="wrap"><p class="eyebrow">CREATIVE DEVELOPER LAB / TOOLS</p><h1>Storycraft Studio</h1><p class="lead">Plan short video scenes and check subtitles in one private, local workspace.</p><p class="note">No API keys. No uploads to a server. Estimated timings only.</p></header>
+<main class="wrap">
+<section aria-labelledby="plan-title"><div class="heading"><span>01</span><h2 id="plan-title">Storyboard planner</h2></div>
+<form id="plan-form"><label for="story">Narration or script</label><textarea id="story" rows="7" required placeholder="Paste your story here…"></textarea>
+<div class="settings"><label>Maximum scene length (seconds)<input type="number" id="seconds" min="1" max="60" value="10" required></label><label>Speaking rate (words/minute)<input type="number" id="wpm" min="60" max="300" value="150" required></label></div>
+<div class="actions"><button type="submit">Generate storyboard</button><button type="button" id="example" class="secondary">Load example</button></div></form>
+<p id="plan-status" role="status"></p><div id="scenes"></div>
+<div class="actions"><button id="json" disabled class="secondary">Export JSON</button><button id="srt" disabled class="secondary">Export SRT</button><button id="transfer" disabled class="secondary">Check generated subtitles</button></div>
+</section>
+<section aria-labelledby="check-title"><div class="heading"><span>02</span><h2 id="check-title">Subtitle quality checker</h2></div>
+<form id="check-form"><label for="subtitles">SRT subtitles</label><textarea id="subtitles" rows="8" placeholder="Paste SRT contents or choose a local file"></textarea><label for="file">Open local SRT file</label><input id="file" type="file" accept=".srt,text/plain,application/x-subrip">
+<div class="settings"><label>Maximum characters per second<input type="number" id="cps" min="1" max="100" value="20" required></label><label>Maximum characters per line<input type="number" id="line-length" min="1" max="200" value="42" required></label></div><button type="submit">Analyze subtitles</button></form>
+<p id="check-status" role="status"></p><ul id="issues"></ul></section>
+</main><footer class="wrap">MIT-licensed tools · <a href="https://github.com/Hkoryy01/learning">Source on GitHub</a> · Early-stage prototype</footer>
+<script type="module" src="./app.mjs"></script></body></html>
